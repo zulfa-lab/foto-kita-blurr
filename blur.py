@@ -1,3 +1,5 @@
+# sebelum jalanin, instal ke terminal dulu media pipe: pip install opencv-python mediapipe
+
 import cv2
 import mediapipe as mp
 
